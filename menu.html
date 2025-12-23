@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9jaTaste&trade; - Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- NAV BAR-->
+    <header>
+        <div class="logo">9ja <span>Taste</span></div>
+        <div class="hamburger" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+        <nav>
+            <ul id="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reservation.html">Reservation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--MENU SECTION-->
+    <main class="menu-page">
+        <h1 class="menu-title"> Our Delicious Menu</h1>
+
+        <!--FOOD GRID-->
+        <div class="food-container">
+            <!--Item 1-->
+            <div class="food-card">
+                <img src="images/jollof.jpg" alt="Smokey Jollof Rice" class="food-img">
+                <h3>Smokey Jollof Rice.</h3>
+                <p>Served with fried plantain and chicken.</p>
+                <span class="price">₦3,500</span>
+                <button class="btn-sm">Order</button>
+            </div>
+            <!--Item 2-->
+            <div class="food-card">
+                <img src="images/egusi.jpg" alt="Egusi and Pounded Yam" class="food-img">
+                <h3>Egusi and Pounded Yam.</h3>
+                <p>Rich soup with assorted goat meats.</p>
+                <span class="price">₦4,000</span>
+                <button class="btn-sm">Order</button>
+            </div>
+             <!-- Item 3 -->
+            <div class="food-card">
+                <img src="images/pepper-soup.jpg" alt="Pepper Soup" class="food-img">
+                <h3>Pepper Soup</h3>
+                <p>Spicy catfish pepper soup.</p>
+                <span class="price">₦2,500</span>
+                <button class="btn-sm">Order</button>
+            </div>
+            <!-- Item 4 -->
+            <div class="food-card">
+                <img src="images/amala.jpeg" alt="Amala" class="food-img">
+                <h3>Amala & Ewedu</h3>
+                <p>Soft Amala with gbegiri and ewedu soup.</p>
+                <span class="price">₦2,000</span>
+                <button class="btn-sm">Order</button>
+            </div>
+        </div>
+    </main>
+        <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 9jaTaste&trade; Restaurant. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    
+</body>
+</html>
